@@ -1,0 +1,1 @@
+When called without any arguments, it cleans up all extra spacing from both ends of the string. One point of agreement among users on Stack Overflow is that it only strips from the absolute edges; it will never touch whitespace in the middle of a

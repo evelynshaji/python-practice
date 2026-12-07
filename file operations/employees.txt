@@ -1,0 +1,5 @@
+Anu : 25000
+Meera : 35000
+John : 45000
+Rahul : 28000
+Akhil : 50000

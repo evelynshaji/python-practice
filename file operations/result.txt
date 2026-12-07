@@ -1,0 +1,5 @@
+Anu:85
+Meera:45
+John:65
+Rahul:38
+Akhil:90

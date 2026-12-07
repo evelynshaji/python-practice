@@ -1,0 +1,5 @@
+print("hi there")
+print("jhdhfjsdfkhfkdfksfh")
+print("yesterday i watched bethlehem kudumba unit movie")
+print("yesterday i ate biriyani")
+print("my fav color is blue")

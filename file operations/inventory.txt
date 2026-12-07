@@ -1,0 +1,5 @@
+Rice:5
+Milk:15
+Sugar:8
+Wheat:20
+Oil:6
